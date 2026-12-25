@@ -1,0 +1,26 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+App_Data/
+*.db
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+playwright-report/
+test-results/
+
+# Secrets & Environment
+.env
+appsettings.Development.json
+appsettings.Local.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+
+Reports
